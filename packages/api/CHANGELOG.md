@@ -1,5 +1,27 @@
 # Changelog
 
+## [1.5.0](https://github.com/F3-Nation/f3-nation/compare/pkg-api@1.4.0...pkg-api@1.5.0) (2026-12-29)
+
+
+### Features
+
+* **db:** add Better Auth's tables and make users its user table ([#2347](https://github.com/F3-Nation/f3-nation/issues/2347)) ([59562a3](https://github.com/F3-Nation/f3-nation/commit/59562a333afc84dd3c7027dad75a724392bf5f03))
+
+
+### Bug Fixes
+
+* **api,slackbot:** reject an unknown or unavailable event tag on an event instance ([#2488](https://github.com/F3-Nation/f3-nation/issues/2488)) ([6982317](https://github.com/F3-Nation/f3-nation/commit/6982317e0853e5bfe77f097e1d4c5c94cbde3fbf))
+* **validators,map:** let a workout be edited when its stored address is too short ([#2473](https://github.com/F3-Nation/f3-nation/issues/2473)) ([7ddbea3](https://github.com/F3-Nation/f3-nation/commit/7ddbea352dc991d912a8caf54acd895b0e88bd56))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @acme/auth bumped to 0.3.8
+    * @acme/db bumped to 0.18.0
+    * @acme/validators bumped to 0.8.0
+
 ## [1.4.0](https://github.com/F3-Nation/f3-nation/compare/pkg-api@1.3.0...pkg-api@1.4.0) (2026-12-28)
 
 

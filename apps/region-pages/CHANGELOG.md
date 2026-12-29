@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.3.5](https://github.com/F3-Nation/f3-nation/compare/region-pages@0.3.4...region-pages@0.3.5) (2026-12-29)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @acme/api bumped to 1.5.0
+
 ## [0.3.4](https://github.com/F3-Nation/f3-nation/compare/region-pages@0.3.3...region-pages@0.3.4) (2026-12-28)
 
 

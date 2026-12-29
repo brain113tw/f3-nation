@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.18.0](https://github.com/F3-Nation/f3-nation/compare/pkg-db@0.17.0...pkg-db@0.18.0) (2026-12-29)
+
+
+### Features
+
+* **db:** add Better Auth's tables and make users its user table ([#2347](https://github.com/F3-Nation/f3-nation/issues/2347)) ([59562a3](https://github.com/F3-Nation/f3-nation/commit/59562a333afc84dd3c7027dad75a724392bf5f03))
+
 ## [0.17.0](https://github.com/F3-Nation/f3-nation/compare/pkg-db@0.16.1...pkg-db@0.17.0) (2026-12-28)
 
 
